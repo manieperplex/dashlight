@@ -22,21 +22,6 @@
     "packages/server/src/**/*.ts": "pnpm --filter @dashlight/server exec eslint --fix",
     "packages/web/src/**/*.{ts,tsx}": "pnpm --filter @dashlight/web exec eslint --fix"
   },
-  "pnpm": {
-    "peerDependencyRules": {
-      "allowedVersions": {
-        "eslint-plugin-react-hooks>eslint": ">=10"
-      }
-    },
-    "overrides": {
-      "brace-expansion": "^5.0.9",
-      "esbuild": "^0.28.1",
-      "@babel/core": "^7.29.7"
-    },
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ]
-  },
   "devDependencies": {
     "husky": "^9.1.7",
     "lint-staged": "^17.1.1",
