@@ -15,12 +15,12 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.1",
-    "hono": "^4.13.3",
+    "@hono/node-server": "^2.1.6",
+    "hono": "^4.13.16",
     "jose": "^6.2.9",
     "js-yaml": "^5.3.0",
     "lru-cache": "^11.5.2",
-    "undici": "^8.9.0"
+    "undici": "^8.12.2"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
